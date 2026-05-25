@@ -1,0 +1,12 @@
+.NavigatorContainer {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.NavigatorLink {
+  padding: 10px;
+  border: 1px solid #ffffff;
+  color: black;
+  text-decoration: none;
+}

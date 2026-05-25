@@ -1,0 +1,22 @@
+.ContainerCharacterChulangano {
+  width: 90%;
+  padding: 15px;
+  border: 1px solid #ffffff;
+  display: flex;
+  gap: 15px;
+  cursor: pointer;
+}
+
+.ContainerCharacterChulangano img {
+  height: 120px;
+}
+
+.InfoCharacterContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.InfoCharacterContainer h1 {
+  font-size: 22px;
+}

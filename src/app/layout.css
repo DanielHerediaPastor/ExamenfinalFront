@@ -1,0 +1,15 @@
+.MainContainer {
+  min-height: 100vh;
+  padding: 25px;
+  background-color: #FABADA;
+}
+
+
+.TitleContainer {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.TitleContainer h1 {
+  color: black;
+}

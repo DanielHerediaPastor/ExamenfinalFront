@@ -1,0 +1,33 @@
+.ContainerCharacterDet {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+.ContainerCharacterDet img {
+    width: 300px;
+}
+
+.InfoCharacterDet {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.Botonatras {
+    margin-top: 20px;
+    width: fit-content;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+.Botonatras:hover {
+    background-color: rgb(54, 54, 54);
+}
